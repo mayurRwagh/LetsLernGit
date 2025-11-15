@@ -3,7 +3,7 @@ public class Sum{
         int a=89;
         int b=56;
         int c=a+b;
-        System.out.println(c);
+        System.out.println("the sum is"+c);
     }
 
-}
+} 
